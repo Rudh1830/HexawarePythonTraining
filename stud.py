@@ -1,0 +1,7 @@
+stud = input("enter name:")
+upper = stud.upper()
+lower = stud.lower()
+length  = len(stud)
+print("uppercase", upper)
+print("lowercase",lower)
+print("length", length)
