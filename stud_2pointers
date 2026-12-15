@@ -1,0 +1,23 @@
+# ============================================================
+# PROBLEM 4: STUDENT SCORE PAIR - TWO POINTERS
+# ============================================================
+
+
+def find_pair(scores, target):
+    left = 0
+    right = len(scores) - 1
+
+    while left < right:
+        total = scores[left] + scores[right]
+        if total == target:
+            return scores[left], scores[right]
+        elif total < target:
+            left += 1
+        else:
+            right -= 1
+
+    return None
+if __name__ == "__main__":
+    print("\nPROBLEM 4: TWO POINTERS")
+    scores = [20, 30, 40, 50, 60, 70, 80]
+    print("Pair:", find_pair(scores, 90))
